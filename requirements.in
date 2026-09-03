@@ -1,0 +1,33 @@
+# LangChain core
+langchain
+langchain-openai
+langchain-community
+langchain-text-splitters
+
+# OpenAI
+openai
+
+# Vector retrieval
+faiss-cpu
+
+# Sparse retrieval
+rank-bm25
+
+# Embeddings and cross-encoder reranking
+sentence-transformers
+
+# Document processing
+PyMuPDF
+
+# Configuration
+python-dotenv
+pydantic
+pydantic-settings
+PyYAML
+
+# Data processing
+numpy
+pandas
+
+# Utilities
+tqdm
